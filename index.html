@@ -435,6 +435,8 @@ main>section.bloco:first-child{margin-top:0}
 form.ad{background:var(--surface);color:var(--text);border-radius:20px;padding:26px;display:grid;gap:15px;box-shadow:var(--shadow-lg)}
 form.ad h3{margin:0;font-size:1.2rem;font-weight:900}
 form.ad label{font-weight:800;font-size:.92rem;display:grid;gap:6px}
+form.ad label[hidden]{display:none}
+form.ad .dica{font-weight:600;font-size:.84rem;color:var(--dim)}
 form.ad input,form.ad select,form.ad textarea{border:1.5px solid var(--border);border-radius:12px;padding:12px 14px;background:var(--surface2);color:var(--text);width:100%;font-weight:600}
 form.ad textarea{min-height:92px;resize:vertical}
 form.ad input:focus,form.ad select:focus,form.ad textarea:focus{outline:3px solid var(--gold);border-color:transparent;background:var(--surface)}
@@ -760,7 +762,7 @@ footer h3.col::after{content:"";display:block;width:38px;height:3px;background:v
       <article class="evento loja reveal">
         <div class="loja-arte">
           <span class="letra" aria-hidden="true">M</span>
-          <span class="pill">Empresa</span>
+          <span class="pill">Empresa · Marcenaria</span>
           <div class="nome">Marcenaria <span>Neves</span></div>
           <div class="regua" aria-hidden="true"></div>
           <div class="sub">Móveis planejados sob medida</div>
@@ -781,7 +783,7 @@ footer h3.col::after{content:"";display:block;width:38px;height:3px;background:v
       <article class="evento loja reveal">
         <div class="loja-arte">
           <span class="letra" aria-hidden="true">L</span>
-          <span class="pill">Empresa</span>
+          <span class="pill">Empresa · Cabeleireiro</span>
           <div class="nome">Salão da <span>Lourdes</span></div>
           <div class="regua" aria-hidden="true"></div>
           <div class="sub">Cortes masculinos, femininos e de criança</div>
@@ -795,6 +797,26 @@ footer h3.col::after{content:"";display:block;width:38px;height:3px;background:v
             <div class="linha-info"><svg class="ic" aria-hidden="true"><use href="#i-telefone"/></svg><span>WhatsApp: <b>(11) 98384-7507</b></span></div>
           </div>
           <a class="btn btn-wa" href="https://wa.me/5511983847507?text=Ol%C3%A1!%20Vi%20o%20Sal%C3%A3o%20de%20Cabeleireiro%20da%20Lourdes%20no%20GN%20PORTAL%20DE%20NOT%C3%8DCIAS%20e%20quero%20agendar%20um%20hor%C3%A1rio." target="_blank" rel="noopener"><svg class="ic" aria-hidden="true"><use href="#i-chat"/></svg>Agendar no WhatsApp</a>
+        </div>
+      </article>
+
+      <article class="evento loja reveal">
+        <div class="loja-arte">
+          <span class="letra" aria-hidden="true">E</span>
+          <span class="pill">Empresa</span>
+          <div class="nome">EM Prof. Antonio <span>Maschietto</span></div>
+          <div class="regua" aria-hidden="true"></div>
+          <div class="sub">Escola municipal de ensino médio</div>
+          <a class="tel" href="https://wa.me/551147497324?text=Ol%C3%A1!%20Vi%20a%20EM%20Prof.%20Antonio%20Maschietto%20no%20GN%20PORTAL%20DE%20NOT%C3%8DCIAS%20e%20quero%20informa%C3%A7%C3%B5es%20sobre%20a%20escola." target="_blank" rel="noopener" aria-label="WhatsApp da EM Prof. Antonio Maschietto: (11) 4749-7324"><svg class="ic" aria-hidden="true"><use href="#i-telefone"/></svg>WhatsApp: (11) 4749-7324</a>
+        </div>
+        <div class="corpo">
+          <h3>EM Prof. Antonio Maschietto</h3>
+          <p class="summary" style="margin-bottom:18px"><b>Escola municipal de ensino médio no Jardim Santa Inês</b></p>
+          <div class="info-linhas">
+            <a class="linha-info" href="https://www.google.com/maps/dir/?api=1&amp;destination=EM+Prof.+Antonio+Maschietto%2C+Jardim+Santa+In%C3%AAs%2C+Suzano+-+SP" target="_blank" rel="noopener" aria-label="Ver como chegar à EM Prof. Antonio Maschietto no Google Maps: Jardim Santa Inês, Suzano/SP"><svg class="ic" aria-hidden="true"><use href="#i-pin"/></svg><span><span class="endereco-txt">Jardim Santa Inês, Suzano/SP</span><span class="como-chegar">Toque para ver como chegar →</span></span></a>
+            <div class="linha-info"><svg class="ic" aria-hidden="true"><use href="#i-telefone"/></svg><span>WhatsApp: <b>(11) 4749-7324</b></span></div>
+          </div>
+          <a class="btn btn-wa" href="https://wa.me/551147497324?text=Ol%C3%A1!%20Vi%20a%20EM%20Prof.%20Antonio%20Maschietto%20no%20GN%20PORTAL%20DE%20NOT%C3%8DCIAS%20e%20quero%20informa%C3%A7%C3%B5es%20sobre%20a%20escola." target="_blank" rel="noopener"><svg class="ic" aria-hidden="true"><use href="#i-chat"/></svg>Falar no WhatsApp</a>
         </div>
       </article>
     </div>
@@ -973,6 +995,93 @@ footer h3.col::after{content:"";display:block;width:38px;height:3px;background:v
                 <option>Serviço</option>
               </select>
             </label>
+            <label>Tipo de comércio / negócio *
+              <select id="adComercio" aria-describedby="adComercioDica">
+                <option value="">Escolha o tipo do seu comércio…</option>
+                <optgroup label="Alimentação">
+                  <option>Adega / bebidas</option>
+                  <option>Açougue</option>
+                  <option>Bar / boteco</option>
+                  <option>Cafeteria</option>
+                  <option>Depósito de água e gás</option>
+                  <option>Hortifruti / sacolão</option>
+                  <option>Lanchonete / pastelaria</option>
+                  <option>Mercado / mercearia</option>
+                  <option>Padaria / confeitaria</option>
+                  <option>Pizzaria</option>
+                  <option>Restaurante</option>
+                  <option>Sorveteria / açaí</option>
+                  <option>Supermercado</option>
+                </optgroup>
+                <optgroup label="Beleza e cuidados">
+                  <option>Barbearia</option>
+                  <option>Cabeleireiro / salão de beleza</option>
+                  <option>Clínica de estética</option>
+                  <option>Cosméticos / perfumaria</option>
+                  <option>Manicure / pedicure</option>
+                </optgroup>
+                <optgroup label="Lojas e varejo">
+                  <option>Bazar / papelaria</option>
+                  <option>Brinquedos</option>
+                  <option>Celular / eletrônicos</option>
+                  <option>Floricultura</option>
+                  <option>Informática</option>
+                  <option>Loja de calçados</option>
+                  <option>Loja de móveis</option>
+                  <option>Loja de roupas</option>
+                  <option>Loja de variedades / utilidades</option>
+                  <option>Loja em geral</option>
+                  <option>Ótica</option>
+                  <option>Pet shop / casa de ração</option>
+                  <option>Relojoaria / joalheria</option>
+                </optgroup>
+                <optgroup label="Construção e casa">
+                  <option>Chaveiro</option>
+                  <option>Ferragens / ferramentas</option>
+                  <option>Marcenaria / móveis planejados</option>
+                  <option>Material de construção</option>
+                  <option>Serralheria</option>
+                  <option>Tintas</option>
+                  <option>Vidraçaria</option>
+                </optgroup>
+                <optgroup label="Automóvel">
+                  <option>Auto peças</option>
+                  <option>Borracharia</option>
+                  <option>Funilaria e pintura</option>
+                  <option>Lava-rápido</option>
+                  <option>Mecânica / oficina</option>
+                  <option>Posto de combustível</option>
+                  <option>Proteção veicular / seguros</option>
+                </optgroup>
+                <optgroup label="Saúde">
+                  <option>Academia / fitness</option>
+                  <option>Clínica / consultório</option>
+                  <option>Dentista / odontologia</option>
+                  <option>Farmácia / drogaria</option>
+                  <option>Veterinário</option>
+                </optgroup>
+                <optgroup label="Serviços, educação e outros">
+                  <option>Advocacia</option>
+                  <option>Assistência técnica</option>
+                  <option>Bicicletaria</option>
+                  <option>Contabilidade</option>
+                  <option>Escola</option>
+                  <option>Cursos / aulas particulares</option>
+                  <option>Evento / festa</option>
+                  <option>Gráfica / copiadora</option>
+                  <option>Hotel / pousada</option>
+                  <option>Imobiliária</option>
+                  <option>Salão de festas</option>
+                  <option>Serviço em geral</option>
+                  <option>Transporte / viagens</option>
+                  <option value="Outro">Outro tipo de comércio</option>
+                </optgroup>
+              </select>
+              <span class="dica" id="adComercioDica">Escolha o tipo para seu anúncio já chegar identificado no WhatsApp.</span>
+            </label>
+            <label id="adComercioOutroWrap" hidden>Qual é o tipo do seu comércio? *
+              <input id="adComercioOutro" type="text" placeholder="Ex.: Casa de festas, oficina de bicicletas…">
+            </label>
             <label>Nome da empresa, evento ou patrocinador *
               <input id="adNome" type="text" placeholder="Ex.: Empresa do Centro" autocomplete="organization">
             </label>
@@ -990,7 +1099,7 @@ footer h3.col::after{content:"";display:block;width:38px;height:3px;background:v
             <label>Instagram (se tiver)
               <input id="adInsta" type="text" placeholder="@suaempresa">
             </label>
-            <p class="erro" id="adErro">Preencha nome, descrição e seu WhatsApp para enviar o anúncio.</p>
+            <p class="erro" id="adErro">Escolha o tipo de comércio e preencha nome, descrição e seu WhatsApp para enviar o anúncio.</p>
             <button class="btn btn-wa" type="submit"><svg class="ic" aria-hidden="true"><use href="#i-chat"/></svg>Enviar anúncio pelo WhatsApp</button>
             <p class="aviso">Ao enviar, abre o WhatsApp com os dados prontos. O anúncio entra no portal depois da aprovação.</p>
           </form>
@@ -1563,19 +1672,33 @@ editorias.addEventListener("click", function(e){
 });
 
 /* formulário de anúncio -> WhatsApp */
+var adComercioSel = document.getElementById("adComercio"),
+    adComercioOutroWrap = document.getElementById("adComercioOutroWrap"),
+    adComercioOutro = document.getElementById("adComercioOutro");
+adComercioSel.addEventListener("change", function(){
+  var ehOutro = adComercioSel.value === "Outro";
+  adComercioOutroWrap.hidden = !ehOutro;
+  if(ehOutro) adComercioOutro.focus();
+});
 document.getElementById("formAnuncio").addEventListener("submit", function(e){
   e.preventDefault();
   var tipo = document.getElementById("adTipo").value,
+      comercio = adComercioSel.value === "Outro" ? adComercioOutro.value.trim() : adComercioSel.value,
       nome = document.getElementById("adNome").value.trim(),
       desc = document.getElementById("adDesc").value.trim(),
       whats = document.getElementById("adWhats").value.trim(),
       bairro = document.getElementById("adBairro").value.trim(),
       insta = document.getElementById("adInsta").value.trim();
   var erro = document.getElementById("adErro");
-  if(!nome || !desc || !whats){ erro.style.display = "block"; return; }
+  if(!comercio || !nome || !desc || !whats){
+    erro.style.display = "block";
+    if(!comercio) (adComercioSel.value === "Outro" ? adComercioOutro : adComercioSel).focus();
+    return;
+  }
   erro.style.display = "none";
   var msg = "Olá! Quero anunciar no GN PORTAL DE NOTÍCIAS. 📰\n\n" +
-    "Tipo: " + tipo + "\n" +
+    "Tipo de anúncio: " + tipo + "\n" +
+    "Tipo de comércio: " + comercio + "\n" +
     "Nome: " + nome + "\n" +
     "Divulgação: " + desc + "\n" +
     "Meu WhatsApp: " + whats +
