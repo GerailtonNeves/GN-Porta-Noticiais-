@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>GN PORTAL DE NOTÍCIAS — Notícias de Suzano e região</title>
+<title>GN PORTAL DE NOTÍCIAS — Notícias, empregos e comércios de Suzano, Itaquaquecetuba, Ferraz de Vasconcelos, Poá, Arujá e Mogi das Cruzes</title>
 <link rel="icon" type="image/png" sizes="32x32" href="assets/img-01.png">
 <link rel="icon" type="image/png" sizes="192x192" href="assets/img-02.png">
 <link rel="apple-touch-icon" sizes="180x180" href="assets/img-03.png">
@@ -14,11 +14,11 @@
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-title" content="GN Portal de Notícias">
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
-<meta property="og:title" content="GN PORTAL DE NOTÍCIAS — Notícias de Suzano e região">
-<meta property="og:description" content="Notícias de Suzano e região: centro e bairros, cidade, segurança, trânsito e obras, esporte e cultura.">
+<meta property="og:title" content="GN PORTAL DE NOTÍCIAS — Suzano, Itaquaquecetuba, Ferraz de Vasconcelos, Poá, Arujá e Mogi das Cruzes">
+<meta property="og:description" content="Notícias e empregos de Suzano, Itaquaquecetuba, Ferraz de Vasconcelos, Poá, Arujá e Mogi das Cruzes. Cadastre seu comércio aqui para que todos vejam!">
 <meta property="og:type" content="website">
 <meta property="og:image" content="assets/img-04.png">
-<meta name="description" content="GN PORTAL DE NOTÍCIAS: notícias de Suzano e região — centro e bairros, empregos, comércios, cidade, segurança, trânsito e obras, esporte e cultura. Siga o portal e anuncie sua empresa ou evento.">
+<meta name="description" content="GN PORTAL DE NOTÍCIAS: notícias e empregos de Suzano, Itaquaquecetuba, Ferraz de Vasconcelos, Poá, Arujá e Mogi das Cruzes, comércios do centro e dos bairros. Cadastre seu comércio aqui para que todos vejam!">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Archivo:ital,wght@0,500;0,600;0,700;0,800;0,900;1,700&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&display=swap" rel="stylesheet">
@@ -556,6 +556,35 @@ footer h3.col::after{content:"";display:block;width:38px;height:3px;background:v
 .passagens-arte-txt .cotacao-gratis{background:linear-gradient(180deg,var(--gold-soft),var(--gold));color:#231a00;
   font-weight:900;letter-spacing:.08em;border-radius:999px;padding:8px 20px;margin-top:8px;box-shadow:0 10px 22px -8px rgba(245,179,1,.9)}
 
+
+/* ---------- cidades atendidas ---------- */
+.cidades-faixa{display:flex;flex-wrap:wrap;gap:8px;margin-top:18px}
+.cidade-pill{display:inline-flex;align-items:center;gap:6px;border:1.5px solid rgba(245,179,1,.65);
+  background:rgba(245,179,1,.12);color:#ffe9b0;border-radius:999px;padding:7px 14px;
+  font-weight:800;font-size:.88rem;cursor:pointer;min-height:42px;transition:all .15s ease}
+.cidade-pill:hover{background:var(--gold);color:#231a00}
+.cidade-pill .ic{width:15px;height:15px}
+.cadastre-banner{position:relative;overflow:hidden;border-radius:22px;color:#fff;padding:30px;margin:0 0 20px;
+  background:radial-gradient(560px 300px at 100% 0%,rgba(245,179,1,.4),transparent 60%),linear-gradient(140deg,#0d357f,var(--navy-deep));
+  box-shadow:var(--shadow-lg);display:flex;flex-wrap:wrap;gap:20px;align-items:center}
+.cadastre-banner h3{margin:0 0 8px;font-size:clamp(1.45rem,3.6vw,2rem);font-weight:900;line-height:1.15;text-transform:uppercase;letter-spacing:-.01em}
+.cadastre-banner h3 span{color:var(--gold-soft)}
+.cadastre-banner p{margin:0;color:#d7e3fa;font-weight:600;max-width:640px}
+.cadastre-banner .btn{margin-left:auto;font-size:1.02rem;padding:14px 26px}
+@media (max-width:720px){.cadastre-banner{padding:24px 20px}.cadastre-banner .btn{margin-left:0;width:100%}}
+.filtro-cidades{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 20px}
+.filtro-cidades .chip{background:var(--surface);border-color:var(--border);color:var(--text);box-shadow:var(--shadow);width:auto;flex:0 1 auto}
+.filtro-cidades .chip:hover{border-color:var(--gold);color:var(--gold-text)}
+.filtro-cidades .chip.on{background:var(--gold);border-color:var(--gold);color:#231a00}
+.vitrine-vazia{display:none;margin-bottom:20px}
+.vitrine-vazia.mostra{display:block}
+.tag-cidade{background:var(--navy);color:#fff;font-weight:900}
+.cidade-card{min-width:0}
+.cidade-card .btn{white-space:normal;text-align:center;line-height:1.3}
+.vitrine-grid>*{min-width:0}
+@media (max-width:560px){.btn{white-space:normal;text-align:center;line-height:1.3}}
+@media (prefers-color-scheme:dark){.tag-cidade{background:var(--gold);color:#231a00}}
+
 /* ---------- botão flutuante ---------- */
 .wa-float{position:fixed;right:18px;z-index:70;width:60px;height:60px;border-radius:50%;
   bottom:calc(18px + max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)));
@@ -605,7 +634,7 @@ footer h3.col::after{content:"";display:block;width:38px;height:3px;background:v
 
 <div class="utility">
   <div class="wrap">
-    <span><span class="cidade">Suzano, SP</span></span>
+    <span><span class="cidade">Suzano · Itaquaquecetuba · Ferraz de Vasconcelos · Poá · Arujá · Mogi das Cruzes</span></span>
     <div class="spacer"></div>
     <span class="relogio" role="timer" aria-label="Data e hora atual de Brasília"><svg class="ic" aria-hidden="true"><use href="#i-relogio"/></svg><span id="relogioData"></span><b id="relogioHora">--:--:--</b><span class="relogio-fuso">Brasília</span></span>
     <span class="selo"><span class="dot" aria-hidden="true"></span><span class="js-atualizado">Atualizado em 18/12/2026</span></span>
@@ -622,7 +651,7 @@ footer h3.col::after{content:"";display:block;width:38px;height:3px;background:v
       <a href="#empregos">Empregos</a>
       <a href="#destaque">Manchete</a>
       <a href="#editorias">Editorias</a>
-      <a href="#anuncie">Anuncie aqui</a>
+      <a href="#anuncie">Cadastre seu comércio</a>
     </nav>
     <div class="spacer"></div>
     <div class="acoes">
@@ -634,9 +663,10 @@ footer h3.col::after{content:"";display:block;width:38px;height:3px;background:v
 
 <div class="masthead" id="inicio">
   <div class="wrap">
-    <div class="eyebrow">Suzano e região</div>
+    <div class="eyebrow">Notícias · Empregos · Comércios</div>
     <h1 class="logo-h1"><img class="mast-logo" src="assets/img-05.webp" alt="GN PORTAL DE NOTÍCIAS" width="1786" height="595" fetchpriority="high"></h1>
-    <p class="tagline">Aqui você encontra as notícias da cidade de Suzano e dos bairros, e também os comércios do centro da cidade e dos bairros — tudo em um só lugar!</p>
+    <p class="tagline">Notícias e empregos de <b>Suzano, Itaquaquecetuba, Ferraz de Vasconcelos, Poá, Arujá e Mogi das Cruzes</b> — e a vitrine de comércios, com cadastro aberto para as 6 cidades, tudo em um só lugar!</p>
+    <nav class="cidades-faixa" id="cidadesFaixa" aria-label="Notícias de hoje por cidade"></nav>
     <div class="contador-visitas">
       <span class="contador-icone" aria-hidden="true"><svg class="ic"><use href="#i-pessoas"/></svg></span>
       <p class="contador-txt"><b id="contadorNumero">39</b> pessoas já passaram pelo GN PORTAL DE NOTÍCIAS — siga você também!<span class="contador-sub">Contador automático: o número sobe sozinho a cada novo visitante.</span></p>
@@ -645,7 +675,7 @@ footer h3.col::after{content:"";display:block;width:38px;height:3px;background:v
       <div class="busca-topo">
         <span class="icone-busca" aria-hidden="true"><svg class="ic"><use href="#i-busca"/></svg></span>
         <div class="txt">
-          <h2>Notícias e comércios da região</h2>
+          <h2>Notícias, empregos e comércios das 6 cidades</h2>
           <p>Na página inicial só aparecem as <b>notícias de hoje</b>. Para encontrar uma notícia antiga, pesquise aqui pelo assunto.</p>
         </div>
         <a class="ver-empresas" href="#vitrine">Ver empresas da região<svg class="ic" aria-hidden="true"><use href="#i-seta"/></svg></a>
@@ -654,7 +684,7 @@ footer h3.col::after{content:"";display:block;width:38px;height:3px;background:v
       <form class="search" id="busca" role="search">
         <span class="campo">
           <svg class="ic" aria-hidden="true"><use href="#i-busca"/></svg>
-          <input type="search" id="q" placeholder="Pesquise notícias de hoje e anteriores…" aria-label="Pesquisar notícias de hoje e anteriores por assunto">
+          <input type="search" id="q" placeholder="Pesquise por assunto ou cidade: ex. vagas em Poá…" aria-label="Pesquisar notícias de hoje e anteriores por assunto ou cidade">
         </span>
         <button class="btn btn-gold" type="submit" id="buscaBtn">Pesquisar</button>
       </form>
@@ -697,13 +727,26 @@ footer h3.col::after{content:"";display:block;width:38px;height:3px;background:v
 <main class="wrap">
   <section class="bloco" id="vitrine">
     <div class="sec-head">
-      <div class="txt"><span class="sobre">Vitrine da cidade</span><h2>Empresas, Eventos e Patrocinadores</h2></div>
+      <div class="txt"><span class="sobre">Vitrine das 6 cidades</span><h2>Empresas, Eventos e Patrocinadores</h2></div>
       <div class="regua" aria-hidden="true"></div>
-      <a class="ver-todas" href="#anuncie" style="text-decoration:none">Anuncie aqui<svg class="ic" aria-hidden="true"><use href="#i-seta"/></svg></a>
+      <a class="ver-todas" href="#anuncie" style="text-decoration:none">Cadastre seu comércio<svg class="ic" aria-hidden="true"><use href="#i-seta"/></svg></a>
     </div>
-    <p class="vitrine-intro reveal"><svg class="ic" aria-hidden="true"><use href="#i-pin"/></svg><span>Aqui você encontra <b>os comércios do centro da cidade e dos bairros de Suzano</b>, além dos eventos e patrocinadores da região — tudo em um só lugar!</span></p>
+    <p class="vitrine-intro reveal"><svg class="ic" aria-hidden="true"><use href="#i-pin"/></svg><span>Aqui você encontra <b>os comércios já cadastrados de Suzano e Itaquaquecetuba</b>, além dos eventos e patrocinadores. O cadastro está aberto também para <b>Ferraz de Vasconcelos, Poá, Arujá e Mogi das Cruzes</b> — cadastre seu comércio aqui para que todos vejam! Toque na sua cidade para filtrar:</span></p>
+    <nav class="filtro-cidades" id="filtroCidades" aria-label="Filtrar comércios por cidade"></nav>
+    <div class="cadastre-banner reveal">
+      <div>
+        <h3>Cadastre seu comércio aqui <span>para que todos vejam!</span></h3>
+        <p>Tem comércio em Suzano, Itaquaquecetuba, Ferraz de Vasconcelos, Poá, Arujá ou Mogi das Cruzes? Cadastre no GN PORTAL DE NOTÍCIAS e apareça para os leitores das 6 cidades, com botão direto para o seu WhatsApp.</p>
+      </div>
+      <a class="btn btn-gold" href="#anuncie"><svg class="ic" aria-hidden="true"><use href="#i-megafone"/></svg>Cadastrar meu comércio</a>
+    </div>
+    <div class="empty vitrine-vazia" id="vitrineVazia">
+      <h3 id="vitrineVaziaTitulo">Ainda não há comércios cadastrados nesta cidade</h3>
+      <p id="vitrineVaziaTexto">Seja o primeiro comércio da sua cidade no portal!</p>
+      <a class="btn btn-gold" href="#anuncie" id="vitrineVaziaBtn"><svg class="ic" aria-hidden="true"><use href="#i-megafone"/></svg>Cadastre seu comércio aqui</a>
+    </div>
 
-    <article class="evento loja protecao-card reveal">
+    <article class="evento loja protecao-card reveal" data-cidade="todas">
       <div class="loja-arte">
         <span class="letra" aria-hidden="true">GN</span>
         <span class="pill selo-destaque">★ EM DESTAQUE</span>
@@ -733,7 +776,7 @@ footer h3.col::after{content:"";display:block;width:38px;height:3px;background:v
       </div>
     </article>
 
-    <article class="evento loja protecao-card reveal">
+    <article class="evento loja protecao-card reveal" data-cidade="todas">
       <div class="loja-arte">
         <span class="letra" aria-hidden="true">GN</span>
         <span class="pill selo-destaque">★ EM DESTAQUE</span>
@@ -762,7 +805,7 @@ footer h3.col::after{content:"";display:block;width:38px;height:3px;background:v
       </div>
     </article>
 
-    <article class="evento loja protecao-card mary-destaque reveal">
+    <article class="evento loja protecao-card mary-destaque reveal" data-cidade="Itaquaquecetuba">
       <div class="loja-arte">
         <span class="letra" aria-hidden="true">M</span>
         <span class="pill selo-destaque">★ EM DESTAQUE</span>
@@ -796,7 +839,7 @@ footer h3.col::after{content:"";display:block;width:38px;height:3px;background:v
       </div>
     </article>
 
-    <article class="evento loja protecao-card paraibano-destaque reveal">
+    <article class="evento loja protecao-card paraibano-destaque reveal" data-cidade="Itaquaquecetuba">
       <div class="loja-arte">
         <span class="letra" aria-hidden="true">P</span>
         <span class="pill selo-destaque">★ EM DESTAQUE</span>
@@ -826,7 +869,7 @@ footer h3.col::after{content:"";display:block;width:38px;height:3px;background:v
     </article>
 
     <div class="vitrine-grid">
-      <article class="evento loja reveal">
+      <article class="evento loja reveal" data-cidade="Suzano">
         <div class="loja-arte">
           <span class="letra" aria-hidden="true">M</span>
           <span class="pill">Local · Parque e lazer</span>
@@ -847,7 +890,7 @@ footer h3.col::after{content:"";display:block;width:38px;height:3px;background:v
         </div>
       </article>
 
-      <article class="evento loja reveal">
+      <article class="evento loja reveal" data-cidade="Suzano">
         <div class="loja-arte">
           <span class="letra" aria-hidden="true">M</span>
           <span class="pill">Empresa · Marcenaria</span>
@@ -868,7 +911,7 @@ footer h3.col::after{content:"";display:block;width:38px;height:3px;background:v
         </div>
       </article>
 
-      <article class="evento loja reveal">
+      <article class="evento loja reveal" data-cidade="Suzano">
         <div class="loja-arte">
           <span class="letra" aria-hidden="true">L</span>
           <span class="pill">Empresa · Cabeleireiro</span>
@@ -888,7 +931,7 @@ footer h3.col::after{content:"";display:block;width:38px;height:3px;background:v
         </div>
       </article>
 
-      <article class="evento loja reveal">
+      <article class="evento loja reveal" data-cidade="Suzano">
         <div class="loja-arte">
           <span class="letra" aria-hidden="true">E</span>
           <span class="pill">Empresa · Escola</span>
@@ -912,19 +955,19 @@ footer h3.col::after{content:"";display:block;width:38px;height:3px;background:v
     </div>
 
     <div class="empty vitrine-cta reveal">
-      <h3>Seu negócio pode aparecer aqui</h3>
-      <p>Espaço reservado para empresas, eventos e patrocinadores de Suzano e região divulgarem para os leitores do portal. Envie seu anúncio abaixo — ele passa pela aprovação do portal antes de entrar no ar.</p>
-      <a class="btn btn-gold" href="#anuncie"><svg class="ic" aria-hidden="true"><use href="#i-megafone"/></svg>Quero anunciar</a>
+      <h3>Cadastre seu comércio aqui para que todos vejam!</h3>
+      <p>Espaço para empresas, eventos e patrocinadores de Suzano, Itaquaquecetuba, Ferraz de Vasconcelos, Poá, Arujá e Mogi das Cruzes divulgarem para os leitores do portal. Envie seu cadastro abaixo — ele passa pela aprovação do portal antes de entrar no ar.</p>
+      <a class="btn btn-gold" href="#anuncie"><svg class="ic" aria-hidden="true"><use href="#i-megafone"/></svg>Cadastrar meu comércio</a>
     </div>
   </section>
 
   <section class="bloco" id="empregos">
     <div class="sec-head">
-      <div class="txt"><span class="sobre">Trabalho na região</span><h2>Empregos em Suzano e região</h2></div>
-      <span class="conta">4.782 vagas na região · 14/12/2026</span>
+      <div class="txt"><span class="sobre">Trabalho nas 6 cidades</span><h2>Empregos na região</h2></div>
+      <span class="conta">Suzano · Itaquaquecetuba · Ferraz · Poá · Arujá · Mogi</span>
       <div class="regua" aria-hidden="true"></div>
     </div>
-    <p class="vitrine-intro reveal"><svg class="ic" aria-hidden="true"><use href="#i-maleta"/></svg><span>Procurando trabalho? Aqui você encontra <b>as vagas de emprego de Suzano e das cidades vizinhas</b>, com o caminho direto para se candidatar em cada cidade.</span></p>
+    <p class="vitrine-intro reveal"><svg class="ic" aria-hidden="true"><use href="#i-maleta"/></svg><span>Procurando trabalho? Aqui você encontra <b>as vagas de emprego de Suzano, Itaquaquecetuba, Ferraz de Vasconcelos, Poá, Arujá e Mogi das Cruzes</b>, com o caminho direto para se candidatar em cada cidade.</span></p>
 
     <article class="emprego-destaque reveal">
       <div class="emprego-numero">
@@ -987,35 +1030,47 @@ footer h3.col::after{content:"";display:block;width:38px;height:3px;background:v
 
       <article class="cidade-card reveal">
         <div class="topo">
-          <div><h3>Guararema</h3><div class="programa">Serviço de Atendimento ao Trabalhador (SAT)</div></div>
-          <div class="vagas-total"><b>311</b><span>vagas</span></div>
+          <div><h3>Ferraz de Vasconcelos</h3><div class="programa">Emprega Ferraz · PAT · Prefeitura</div></div>
+          <div class="vagas-total"><b>PAT</b><span>processos seletivos</span></div>
         </div>
-        <p>Destaques: vendedor de consórcio (100), motorista de caminhão (15), roçador (15), atendente balconista (12), auxiliar de produção (11) e operador de telecobrança (10).</p>
+        <p>Processos seletivos presenciais do Emprega Ferraz PAT, com funções como porteiro, auxiliar de limpeza, jardineiro, fiscal de piso e líder de limpeza nas seleções recentes. Leve currículo impresso e documento original com foto.</p>
         <div class="info-linhas">
-          <div class="linha-info"><svg class="ic" aria-hidden="true"><use href="#i-pin"/></svg><span>Secretaria de Emprego: <b>Rua 19 de Setembro, 127, Centro</b></span></div>
-          <div class="linha-info"><svg class="ic" aria-hidden="true"><use href="#i-telefone"/></svg><span>Informações: <b>(11) 4693-1717</b></span></div>
+          <div class="linha-info"><svg class="ic" aria-hidden="true"><use href="#i-pin"/></svg><span>Seleções no <b>CIC — Av. Governador Jânio Quadros, 967, Ferraz de Vasconcelos/SP</b></span></div>
         </div>
-        <a class="btn btn-navy" href="https://nacashovi.com.br/tvaltotiete/%f0%9f%92%bc-alto-tiete-abre-4-782-vagas-de-emprego-nesta-segunda-feira-14/" target="_blank" rel="noopener"><svg class="ic" aria-hidden="true"><use href="#i-maleta"/></svg>Ver detalhes das vagas</a>
+        <a class="btn btn-navy" href="https://ferrazdevasconcelos.sp.gov.br/web/desenvolvimento-economico-e-agricultura/ferraz-promove-processo-seletivo-presencial-com-vagas-para-cinco-funcoes-nesta-quinta-feira/" target="_blank" rel="noopener"><svg class="ic" aria-hidden="true"><use href="#i-maleta"/></svg>Ver vagas no site da Prefeitura</a>
       </article>
 
       <article class="cidade-card reveal">
         <div class="topo">
-          <div><h3>Biritiba-Mirim</h3><div class="programa">Vale Encantado Eco Park e Hotel</div></div>
-          <div class="vagas-total"><b>22</b><span>vagas</span></div>
+          <div><h3>Poá</h3><div class="programa">PAT · Prefeitura de Poá</div></div>
+          <div class="vagas-total"><b>PAT</b><span>vagas da semana</span></div>
         </div>
-        <p>Hotelaria, lazer e manutenção: atendente operacional de parque (8), atendente operacional de hotel (4), auxiliar de cozinha (3), ajudante de cozinha (2), ajudante de manutenção, eletricista, recepcionista e assistente de marketing.</p>
+        <p>Vagas abertas divulgadas pelo PAT de Poá em áreas como produção, telemarketing, comércio, construção civil, cozinha e limpeza, em Poá e cidades vizinhas. A candidatura é presencial no PAT.</p>
         <div class="info-linhas">
-          <div class="linha-info"><svg class="ic" aria-hidden="true"><use href="#i-telefone"/></svg><span>RH: <b>(11) 94708-2043</b> · Currículo: <b>rh@valeencantado.com.br</b></span></div>
+          <div class="linha-info"><svg class="ic" aria-hidden="true"><use href="#i-pin"/></svg><span>Comparecer no PAT: <b>Rua Vinte e Seis de Março, 372, Centro, Poá/SP</b></span></div>
         </div>
-        <a class="btn btn-wa" href="https://wa.me/5511947082043?text=Ol%C3%A1!%20Vi%20as%20vagas%20do%20Vale%20Encantado%20no%20GN%20PORTAL%20DE%20NOT%C3%8DCIAS%20e%20quero%20me%20candidatar." target="_blank" rel="noopener"><svg class="ic" aria-hidden="true"><use href="#i-chat"/></svg>Candidatar pelo WhatsApp</a>
+        <a class="btn btn-navy" href="https://www.instagram.com/p/DgIgtG0GNi7/" target="_blank" rel="noopener"><svg class="ic" aria-hidden="true"><use href="#i-maleta"/></svg>Ver vagas divulgadas pela Prefeitura</a>
+      </article>
+
+      <article class="cidade-card reveal">
+        <div class="topo">
+          <div><h3>Arujá</h3><div class="programa">Arujá Emprega · Prefeitura</div></div>
+          <div class="vagas-total"><b>52</b><span>vagas em 11/12/2026</span></div>
+        </div>
+        <p>Destaques da divulgação de 11/12/2026: auxiliar de logística (35), ajudante de carga e descarga (10), vendedor (2), auxiliar administrativo, auxiliar de manutenção predial, auxiliar de padeiro, auxiliar de vendas e motorista entregador.</p>
+        <div class="info-linhas">
+          <div class="linha-info"><svg class="ic" aria-hidden="true"><use href="#i-pin"/></svg><span>Arujá Emprega: <b>Rua Adhemar de Barros, 60, Centro</b> · seg a sex, das 8h às 17h</span></div>
+          <div class="linha-info"><svg class="ic" aria-hidden="true"><use href="#i-telefone"/></svg><span>WhatsApp: <b>(11) 4653-4057</b></span></div>
+        </div>
+        <a class="btn btn-navy" href="https://servicosonline.prefeituradearuja.sp.gov.br/servicosonline/arujaemprega/" target="_blank" rel="noopener"><svg class="ic" aria-hidden="true"><use href="#i-maleta"/></svg>Ver vagas do Arujá Emprega</a>
       </article>
     </div>
 
-    <p class="empregos-fonte">Números do levantamento regional divulgado em <a href="https://nacashovi.com.br/tvaltotiete/%f0%9f%92%bc-alto-tiete-abre-4-782-vagas-de-emprego-nesta-segunda-feira-14/" target="_blank" rel="noopener">14/12/2026</a> e da <a href="https://suzano.sp.gov.br/suzano-mais-emprego-divulga-507-vagas-nesta-sexta-feira/" target="_blank" rel="noopener">Prefeitura de Suzano (11/12/2026)</a>, conferidos em 18/12/2026. As vagas mudam conforme são preenchidas — confira a lista atualizada na plataforma oficial da cidade antes de se candidatar. Nunca pague para participar de um processo seletivo.</p>
+    <p class="empregos-fonte">Vagas de Suzano, Itaquaquecetuba e Mogi das Cruzes do levantamento regional divulgado em <a href="https://nacashovi.com.br/tvaltotiete/%f0%9f%92%bc-alto-tiete-abre-4-782-vagas-de-emprego-nesta-segunda-feira-14/" target="_blank" rel="noopener">14/12/2026</a> e da <a href="https://suzano.sp.gov.br/suzano-mais-emprego-divulga-507-vagas-nesta-sexta-feira/" target="_blank" rel="noopener">Prefeitura de Suzano (11/12/2026)</a>; Ferraz de Vasconcelos, Poá e Arujá pelos canais oficiais das prefeituras (Emprega Ferraz PAT, PAT de Poá e Arujá Emprega), conferidos em 19/12/2026. As vagas mudam conforme são preenchidas — confira a lista atualizada na plataforma oficial da cidade antes de se candidatar. Nunca pague para participar de um processo seletivo.</p>
 
     <div class="empty vitrine-cta reveal">
       <h3>Sua empresa está contratando?</h3>
-      <p>Comércio, indústria ou prestador de serviço de Suzano e região: envie sua vaga para o GN PORTAL DE NOTÍCIAS e alcance quem está procurando trabalho. A vaga passa pela aprovação do portal antes de entrar no ar.</p>
+      <p>Comércio, indústria ou prestador de serviço de Suzano, Itaquaquecetuba, Ferraz de Vasconcelos, Poá, Arujá e Mogi das Cruzes: envie sua vaga para o GN PORTAL DE NOTÍCIAS e alcance quem está procurando trabalho. A vaga passa pela aprovação do portal antes de entrar no ar.</p>
       <a class="btn btn-wa" id="empregoDivulgar" href="#" target="_blank" rel="noopener"><svg class="ic" aria-hidden="true"><use href="#i-chat"/></svg>Divulgar minha vaga no WhatsApp</a>
     </div>
   </section>
@@ -1026,7 +1081,7 @@ footer h3.col::after{content:"";display:block;width:38px;height:3px;background:v
       <div class="card weather reveal" id="tempo"></div>
       <div class="card follow-card reveal">
         <h3 class="titulo-card"><svg class="ic" aria-hidden="true"><use href="#i-sino"/></svg>Siga o portal</h3>
-        <p>Toque em Seguir e receba as notícias de Suzano direto no seu WhatsApp, sem pagar nada.</p>
+        <p>Toque em Seguir e receba as notícias e os empregos de Suzano, Itaquaquecetuba, Ferraz de Vasconcelos, Poá, Arujá e Mogi das Cruzes direto no seu WhatsApp, sem pagar nada.</p>
         <a class="btn btn-gold" id="seguirCard" href="#" target="_blank" rel="noopener"><svg class="ic" aria-hidden="true"><use href="#i-chat"/></svg>Seguir no WhatsApp</a>
       </div>
     </div>
@@ -1058,24 +1113,24 @@ footer h3.col::after{content:"";display:block;width:38px;height:3px;background:v
 
   <section class="bloco" id="anuncie">
     <div class="sec-head">
-      <div class="txt"><span class="sobre">Divulgue seu negócio</span><h2>Anuncie no portal</h2></div>
+      <div class="txt"><span class="sobre">Divulgue seu negócio</span><h2>Cadastre seu comércio aqui para que todos vejam</h2></div>
       <div class="regua" aria-hidden="true"></div>
     </div>
     <div class="anuncie-painel reveal">
       <div class="anuncie">
         <div class="pitch">
           <img src="assets/img-13.webp" alt="Vista aérea do Parque Max Feffer, em Suzano">
-          <h3>Sua empresa na frente de quem lê as notícias de Suzano</h3>
-          <p>Tem empresa, evento ou quer patrocinar o GN PORTAL DE NOTÍCIAS? Preencha o formulário: seu anúncio chega direto no WhatsApp do portal para aprovação e combinação de valores.</p>
+          <h3>Sua empresa na frente de quem lê as notícias das 6 cidades</h3>
+          <p>Tem comércio em Suzano, Itaquaquecetuba, Ferraz de Vasconcelos, Poá, Arujá e Mogi das Cruzes? Cadastre aqui: seu anúncio chega direto no WhatsApp do portal para aprovação e combinação de valores, e entra na vitrine da sua cidade.</p>
           <ul>
-            <li><span class="check"><svg class="ic" aria-hidden="true"><use href="#i-check"/></svg></span>Divulgação para leitores do centro e dos bairros</li>
+            <li><span class="check"><svg class="ic" aria-hidden="true"><use href="#i-check"/></svg></span>Divulgação para leitores das 6 cidades, do centro e dos bairros</li>
             <li><span class="check"><svg class="ic" aria-hidden="true"><use href="#i-check"/></svg></span>Botão direto para o WhatsApp do seu negócio</li>
             <li><span class="check"><svg class="ic" aria-hidden="true"><use href="#i-check"/></svg></span>Foto do anúncio pode ser enviada na conversa</li>
           </ul>
         </div>
         <div class="form-wrap">
           <form class="ad" id="formAnuncio" novalidate>
-            <h3>Enviar meu anúncio</h3>
+            <h3>Cadastrar meu comércio</h3>
             <label>Tipo de anúncio
               <select id="adTipo">
                 <option>Empresa / comércio</option>
@@ -1178,6 +1233,17 @@ footer h3.col::after{content:"";display:block;width:38px;height:3px;background:v
             <label>O que você quer divulgar? *
               <textarea id="adDesc" placeholder="Ex.: Promoção de fim de ano, produtos, data e local do evento…"></textarea>
             </label>
+            <label>Cidade do comércio *
+              <select id="adCidade">
+                <option value="">Escolha a cidade…</option>
+                <option>Suzano</option>
+                <option>Itaquaquecetuba</option>
+                <option>Ferraz de Vasconcelos</option>
+                <option>Poá</option>
+                <option>Arujá</option>
+                <option>Mogi das Cruzes</option>
+              </select>
+            </label>
             <div class="row2">
               <label>Seu WhatsApp *
                 <input id="adWhats" type="tel" placeholder="(11) 90000-0000" autocomplete="tel">
@@ -1189,8 +1255,8 @@ footer h3.col::after{content:"";display:block;width:38px;height:3px;background:v
             <label>Instagram (se tiver)
               <input id="adInsta" type="text" placeholder="@suaempresa">
             </label>
-            <p class="erro" id="adErro">Escolha o tipo de comércio e preencha nome, descrição e seu WhatsApp para enviar o anúncio.</p>
-            <button class="btn btn-wa" type="submit"><svg class="ic" aria-hidden="true"><use href="#i-chat"/></svg>Enviar anúncio pelo WhatsApp</button>
+            <p class="erro" id="adErro">Escolha o tipo de comércio e a cidade, e preencha nome, descrição e seu WhatsApp para enviar o cadastro.</p>
+            <button class="btn btn-wa" type="submit"><svg class="ic" aria-hidden="true"><use href="#i-chat"/></svg>Cadastrar meu comércio pelo WhatsApp</button>
             <p class="aviso">Ao enviar, abre o WhatsApp com os dados prontos. O anúncio entra no portal depois da aprovação.</p>
           </form>
         </div>
@@ -1218,7 +1284,7 @@ footer h3.col::after{content:"";display:block;width:38px;height:3px;background:v
           <img class="logo-img" src="assets/img-05.webp" alt="GN PORTAL DE NOTÍCIAS" width="1786" height="595" loading="lazy">
         </a>
         <h2>GN PORTAL DE NOTÍCIAS</h2>
-        <p class="sobre-portal">Um portal de Gerailton Neves com notícias de Suzano e região: centro e bairros, empresas, eventos e serviços da cidade num lugar só.</p>
+        <p class="sobre-portal">Um portal de Gerailton Neves com notícias e empregos de Suzano, Itaquaquecetuba, Ferraz de Vasconcelos, Poá, Arujá e Mogi das Cruzes: comércios do centro e dos bairros, empresas, eventos e serviços num lugar só. Cadastre seu comércio aqui para que todos vejam!</p>
         <a class="btn btn-gold" id="seguirFoot" href="#" target="_blank" rel="noopener"><svg class="ic" aria-hidden="true"><use href="#i-sino"/></svg>Seguir o portal</a>
       </div>
       <div>
@@ -1234,15 +1300,15 @@ footer h3.col::after{content:"";display:block;width:38px;height:3px;background:v
           <a href="https://instagram.com/gnbarato" target="_blank" rel="noopener"><svg class="ic" aria-hidden="true"><use href="#i-instagram"/></svg>Instagram @gnbarato</a>
           <a href="https://www.youtube.com/@gerailtonnevesprotecaoveicular" target="_blank" rel="noopener"><svg class="ic" aria-hidden="true"><use href="#i-youtube"/></svg>YouTube @gerailtonnevesprotecaoveicular</a>
           <a href="https://facebook.com/gerailton.neves" target="_blank" rel="noopener"><svg class="ic" aria-hidden="true"><use href="#i-facebook"/></svg>Facebook Gerailton Neves</a>
-          <a href="#anuncie"><svg class="ic" aria-hidden="true"><use href="#i-megafone"/></svg>Anuncie sua empresa ou evento</a>
+          <a href="#anuncie"><svg class="ic" aria-hidden="true"><use href="#i-megafone"/></svg>Cadastre seu comércio aqui</a>
           <a href="#vitrine"><svg class="ic" aria-hidden="true"><use href="#i-pin"/></svg>Empresas, Eventos e Patrocinadores</a>
-          <a href="#empregos"><svg class="ic" aria-hidden="true"><use href="#i-maleta"/></svg>Empregos em Suzano e região</a>
+          <a href="#empregos"><svg class="ic" aria-hidden="true"><use href="#i-maleta"/></svg>Empregos nas 6 cidades</a>
         </div>
       </div>
     </div>
     <div class="foot-meta">
       <div>Notícias atualizadas em <b id="atualizadoFoot">18 de dezembro de 2026</b>. Na página inicial aparecem só as notícias do dia; as anteriores ficam disponíveis na pesquisa do portal. Cada matéria traz a fonte original — toque em “Ler na fonte” para a reportagem completa.</div>
-      <div>GN PORTAL DE NOTÍCIAS · Suzano, SP · WhatsApp do portal: <a id="footWhats2" href="#" target="_blank" rel="noopener">(11) 98589-7774</a></div>
+      <div>GN PORTAL DE NOTÍCIAS · Suzano, Itaquaquecetuba, Ferraz de Vasconcelos, Poá, Arujá e Mogi das Cruzes · WhatsApp do portal: <a id="footWhats2" href="#" target="_blank" rel="noopener">(11) 98589-7774</a></div>
     </div>
   </div>
 </footer>
@@ -1254,7 +1320,7 @@ footer h3.col::after{content:"";display:block;width:38px;height:3px;background:v
 <script>
 var WA = "5511985897774";
 function waLink(msg){ return "https://wa.me/" + WA + "?text=" + encodeURIComponent(msg); }
-var seguirMsg = "Olá! Quero seguir o GN PORTAL DE NOTÍCIAS e receber as notícias de Suzano no meu WhatsApp. 📰";
+var seguirMsg = "Olá! Quero seguir o GN PORTAL DE NOTÍCIAS e receber as notícias e os empregos de Suzano, Itaquaquecetuba, Ferraz de Vasconcelos, Poá, Arujá e Mogi das Cruzes no meu WhatsApp. 📰";
 document.getElementById("seguirTopo").href = waLink(seguirMsg);
 document.getElementById("seguirCard").href = waLink(seguirMsg);
 document.getElementById("seguirFoot").href = waLink(seguirMsg);
@@ -1351,6 +1417,17 @@ document.getElementById("empregoDivulgar").href = waLink("Olá! Minha empresa es
   window.addEventListener("appinstalled", function(){ btn.hidden = true; });
 })();
 
+var CIDADES = ["Suzano","Itaquaquecetuba","Ferraz de Vasconcelos","Poá","Arujá","Mogi das Cruzes"];
+function detectarCidade(texto){
+  var t = " " + semAcento(texto).replace(/[^a-z0-9]+/g," ") + " ";
+  if(t.indexOf(" itaquaquecetuba ") !== -1 || t.indexOf(" itaqua ") !== -1) return "Itaquaquecetuba";
+  if(t.indexOf(" ferraz de vasconcelos ") !== -1 || t.indexOf(" ferraz ") !== -1) return "Ferraz de Vasconcelos";
+  if(t.indexOf(" mogi das cruzes ") !== -1 || t.indexOf(" mogi ") !== -1) return "Mogi das Cruzes";
+  if(t.indexOf(" poa ") !== -1) return "Poá";
+  if(t.indexOf(" aruja ") !== -1) return "Arujá";
+  if(t.indexOf(" suzano ") !== -1) return "Suzano";
+  return "";
+}
 var CATS = {
   "cidade":"Cidade e Centro",
   "bairros":"Bairros",
@@ -1407,12 +1484,14 @@ function frescorArtigo(a){
 }
 function normalizarArtigo(a){
   a._data = dataArtigo(a) || a._data || 0;
+  if(!a.city) a.city = detectarCidade(a.title + " " + (a.summary||""));
   if(!a._chave) a._chave = semAcento(a.title).replace(/[^a-z0-9 ]/g,"").replace(/\s+/g," ").trim();
   return a;
 }
 
 function newsCard(a){
   var tags = (a.neighborhoods||[]).map(function(b){return '<span class="tag">'+icone("pin")+esc(b)+'</span>';}).join("");
+  if(a.city) tags = '<span class="tag tag-cidade">'+icone("pin")+esc(a.city)+'</span>' + tags;
   if(ehDeHoje(a)) tags = '<span class="tag tag-hoje">Hoje</span>' + tags;
   var frescor = frescorArtigo(a), rotulo = rotuloDataArtigo(a);
   return '<article class="news cat-'+esc(a.category)+' reveal">' +
@@ -1455,7 +1534,7 @@ function renderNoticias(){
   if(manchete){
     document.getElementById("manchete").innerHTML =
       '<div class="hero-media">' +
-        '<img src="assets/img-14.jpg" alt="Letreiro Eu Amo Suzano na praça central da cidade">' +
+        '<img src="assets/img-14.png" alt="Letreiro Eu Amo Suzano na praça central da cidade">' +
         '<span class="pill">Manchete de hoje</span>' +
         '<span class="tempo-tag">'+esc(frescorArtigo(manchete))+'</span>' +
       '</div>' +
@@ -1473,7 +1552,7 @@ function renderNoticias(){
   } else {
     document.getElementById("manchete").innerHTML =
       '<div class="hero-media">' +
-        '<img src="assets/img-14.jpg" alt="Letreiro Eu Amo Suzano na praça central da cidade">' +
+        '<img src="assets/img-14.png" alt="Letreiro Eu Amo Suzano na praça central da cidade">' +
         '<span class="pill">Notícias de hoje</span>' +
       '</div>' +
       '<div class="pad">' +
@@ -1510,7 +1589,7 @@ function renderNoticias(){
     document.getElementById("editorias").innerHTML =
       '<section class="bloco"><div class="empty">' +
       '<h3>Nenhuma notícia de hoje ('+dataHojeRotulo()+') ainda</h3>' +
-      '<p>Assim que saírem notícias de hoje de Suzano e região, elas aparecem aqui. Para ver uma notícia de outro dia, pesquise pelo assunto na busca do portal.</p>' +
+      '<p>Assim que saírem notícias de hoje de Suzano, Itaquaquecetuba, Ferraz de Vasconcelos, Poá, Arujá e Mogi das Cruzes, elas aparecem aqui. Para ver uma notícia de outro dia, pesquise pelo assunto na busca do portal.</p>' +
       '<button class="btn btn-gold" type="button" data-buscar-antigas>'+icone("busca")+'Pesquisar notícia antiga</button>' +
       '</div></section>';
   } else {
@@ -1533,10 +1612,14 @@ function renderNoticias(){
 var FEEDS = [
   '"Prefeitura de Suzano" when:7d',
   'Suzano bairro moradores when:7d',
-  'Suzano "vagas de emprego" OR "Mais Emprego" when:30d',
-  'Suzano polícia GCM when:7d',
-  'Suzano chuva alagamento obras when:7d',
-  'Suzano vôlei cultura esporte when:7d',
+  '(Suzano OR Itaquaquecetuba OR "Ferraz de Vasconcelos" OR Poá OR Arujá OR "Mogi das Cruzes") "vagas de emprego" when:30d',
+  '(Suzano OR Itaquaquecetuba OR "Ferraz de Vasconcelos" OR Poá OR Arujá OR "Mogi das Cruzes") polícia GCM when:7d',
+  '(Suzano OR Itaquaquecetuba OR "Ferraz de Vasconcelos" OR Poá OR Arujá OR "Mogi das Cruzes") chuva alagamento obras when:7d',
+  'Itaquaquecetuba prefeitura bairro when:7d',
+  '"Ferraz de Vasconcelos" prefeitura bairro when:7d',
+  'Poá SP prefeitura bairro when:7d',
+  'Arujá prefeitura bairro when:7d',
+  '"Mogi das Cruzes" prefeitura bairro when:7d',
   '"Alto Tietê" when:7d'
 ];
 var PROXIES = [
@@ -1605,15 +1688,16 @@ var BAIRROS_CONHECIDOS = ["Parque Maria Helena","Jardim Imperador","Miguel Badra
 function classificar(titulo, fonte){
   var t = semAcento(titulo);
   var temSuzano = t.indexOf("suzano") !== -1;
-  var alto = /(alto tiete|mogi das cruzes|mogi|itaquaquecetuba|itaqua|ferraz de vasconcelos|ferraz|\bpoa\b|aruja|guararema|biritiba|salesopolis|santa isabel)/.test(t);
+  var cidade = detectarCidade(titulo);
+  var alto = /(alto tiete|guararema|biritiba|salesopolis|santa isabel)/.test(t);
   if(/(vagas de emprego|mais emprego|emprego|vagas abertas|contratando|jovem aprendiz|estagio|processo seletivo)/.test(t)) return "empregos";
-  if(!temSuzano && alto) return "alto-tiete";
+  if(!cidade && alto) return "alto-tiete";
   if(/(gcm|policia|policial|\bpm\b|pris|apreend|droga|trafic|roubo|furt|sequestr|suspeit|homicid|tiroteio|natal seguro|seguranca)/.test(t)) return "seguranca";
   if(/(volei|superliga|esporte|cultura|cultural|bale|\bshow\b|festival|skate|futebol|flashback|medalha|musica|teatro|cinema|parque max feffer|corrida|atleta|campeonato|copinha|quebra-nozes)/.test(t)) return "esporte-cultura";
   if(/(transito|obra|chuva|alag|enchente|cheia|interdi|rodovia|estrada|trafego|desassoreamento|rio tiet|marginal|cratera|sinalizacao|tapa-buraco|paviment|bloqueia)/.test(t)) return "transito";
   if(/(bairro|moradores|zeladoria|coleta|\bubs\b|parque maria helena|familias|doacoes|ponto de apoio|comunidade|capinacao|rocagem|cata-treco)/.test(t)) return "bairros";
   if(/(prefeitura|camara|saude|educacao|concurso|prefeito|secretaria|fundo social|defesa civil|habitacao)/.test(t)) return "cidade";
-  if(alto && !temSuzano) return "alto-tiete";
+  if(alto && !cidade) return "alto-tiete";
   return semAcento(fonte).indexOf("prefeitura") !== -1 ? "cidade" : "bairros";
 }
 function pad2(n){ return (n<10?"0":"") + n; }
@@ -1664,10 +1748,10 @@ function parseFeed(xml){
     var tNorm = semAcento(titulo);
     if(EXCLUIR.some(function(x){ return tNorm.indexOf(x) !== -1; })) continue;
     if(/instagram|facebook|tiktok/i.test(fonte)) continue;
-    var temSuzano = tNorm.indexOf("suzano") !== -1;
-    var fontePrefeitura = semAcento(fonte).indexOf("prefeitura de suzano") !== -1;
-    var alto = /(alto tiete|mogi|itaqua|ferraz|\bpoa\b|aruja|guararema|biritiba|salesopolis|santa isabel)/.test(tNorm);
-    if(!temSuzano && !fontePrefeitura && !alto) continue;
+    var cidadeNoticia = detectarCidade(titulo);
+    var fontePrefeitura = /prefeitura de (suzano|itaquaquecetuba|ferraz|poa|aruja|mogi)/.test(semAcento(fonte));
+    var alto = /(alto tiete|guararema|biritiba|salesopolis|santa isabel)/.test(tNorm);
+    if(!cidadeNoticia && !fontePrefeitura && !alto) continue;
     var bairros = BAIRROS_CONHECIDOS.filter(function(b){ return tNorm.indexOf(semAcento(b)) !== -1; });
     out.push({
       title: titulo.length > 220 ? titulo.slice(0,217).trim() + "…" : titulo,
@@ -1675,6 +1759,7 @@ function parseFeed(xml){
       source: fonte || "Google Notícias",
       url: url,
       category: classificar(titulo, fonte),
+      city: cidadeNoticia,
       neighborhoods: bairros.slice(0,2),
       freshness: tempoRelativo(data),
       dateLabel: formatarData(data),
@@ -1825,14 +1910,14 @@ document.getElementById("busca").addEventListener("submit", function(e){
   /* A pesquisa alcança todas as notícias do portal, de hoje e dos dias
      anteriores — é o único lugar onde notícia antiga aparece. */
   var locais = ARTICLES.filter(function(a){
-    var hay = norm(a.title+" "+a.summary+" "+(CATS[a.category]||"")+" "+(a.neighborhoods||[]).join(" ")+" "+a.source);
+    var hay = norm(a.title+" "+a.summary+" "+(CATS[a.category]||"")+" "+(a.city||"")+" "+(a.neighborhoods||[]).join(" ")+" "+a.source);
     return termos.every(function(t){ return hay.indexOf(t) !== -1; });
   }).sort(function(a,b){ return (b._data||0) - (a._data||0); });
   showResults(locais, 'Buscando notícias sobre \u201c'+q+'\u201d\u2026');
   var seq = ++buscaSeq;
   var btn = document.getElementById("buscaBtn");
   btn.disabled = true; btn.textContent = "Buscando...";
-  var consulta = /suzano/i.test(q) ? q + " when:90d" : q + " Suzano SP when:90d";
+  var consulta = detectarCidade(q) ? q + " when:90d" : q + " (Suzano OR Itaquaquecetuba OR Ferraz OR Poá OR Arujá OR Mogi) when:90d";
   buscarFeed(consulta).then(function(xml){
     if(seq !== buscaSeq) return;
     var achadas = deduplicar(parseFeed(xml).sort(function(a,b){ return b._data - a._data; })).slice(0,15);
@@ -1882,19 +1967,22 @@ document.getElementById("formAnuncio").addEventListener("submit", function(e){
       comercio = adComercioSel.value === "Outro" ? adComercioOutro.value.trim() : adComercioSel.value,
       nome = document.getElementById("adNome").value.trim(),
       desc = document.getElementById("adDesc").value.trim(),
+      cidade = document.getElementById("adCidade").value,
       whats = document.getElementById("adWhats").value.trim(),
       bairro = document.getElementById("adBairro").value.trim(),
       insta = document.getElementById("adInsta").value.trim();
   var erro = document.getElementById("adErro");
-  if(!comercio || !nome || !desc || !whats){
+  if(!comercio || !nome || !desc || !whats || !cidade){
     erro.style.display = "block";
     if(!comercio) (adComercioSel.value === "Outro" ? adComercioOutro : adComercioSel).focus();
+    else if(!cidade) document.getElementById("adCidade").focus();
     return;
   }
   erro.style.display = "none";
-  var msg = "Olá! Quero anunciar no GN PORTAL DE NOTÍCIAS. 📰\n\n" +
+  var msg = "Olá! Quero cadastrar meu comércio no GN PORTAL DE NOTÍCIAS para que todos vejam. 📰\n\n" +
     "Tipo de anúncio: " + tipo + "\n" +
     "Tipo de comércio: " + comercio + "\n" +
+    "Cidade: " + cidade + "\n" +
     "Nome: " + nome + "\n" +
     "Divulgação: " + desc + "\n" +
     "Meu WhatsApp: " + whats +
@@ -1914,6 +2002,56 @@ var servicos = [
 document.getElementById("servicos").innerHTML = servicos.map(function(s){
   return '<a class="servico" href="'+waLink(s[3])+'" target="_blank" rel="noopener"><b>'+icone(s[0])+s[1]+'</b><span>'+s[2]+'</span><span class="chamar">Chamar no WhatsApp '+icone("seta")+'</span></a>';
 }).join("");
+
+/* faixa das 6 cidades: notícias de hoje da cidade escolhida */
+(function(){
+  var faixa = document.getElementById("cidadesFaixa");
+  if(!faixa) return;
+  faixa.innerHTML = CIDADES.map(function(c){
+    return '<button class="cidade-pill" type="button" data-cidade-noticia="'+esc(c)+'">'+icone("pin")+esc(c)+'</button>';
+  }).join("");
+  faixa.addEventListener("click", function(e){
+    var btn = e.target.closest("[data-cidade-noticia]"); if(!btn) return;
+    var cidade = btn.dataset.cidadeNoticia;
+    var deHoje = noticiasDeHoje().filter(function(a){ return a.city === cidade; });
+    if(deHoje.length){
+      showResults(deHoje, "Notícias de hoje de " + cidade + " (" + deHoje.length + ")");
+    } else {
+      /* sem notícia de hoje da cidade: pesquisa as anteriores dela */
+      var campo = document.getElementById("q");
+      campo.value = cidade;
+      document.getElementById("busca").dispatchEvent(new Event("submit", {cancelable:true}));
+    }
+  });
+})();
+
+/* filtro de comércios por cidade na vitrine */
+(function(){
+  var filtro = document.getElementById("filtroCidades");
+  if(!filtro) return;
+  var vazio = document.getElementById("vitrineVazia");
+  filtro.innerHTML = '<button class="chip on" type="button" data-filtro-cidade="">Todas as cidades</button>' +
+    CIDADES.map(function(c){ return '<button class="chip" type="button" data-filtro-cidade="'+esc(c)+'">'+esc(c)+'</button>'; }).join("");
+  filtro.addEventListener("click", function(e){
+    var btn = e.target.closest("[data-filtro-cidade]"); if(!btn) return;
+    var cidade = btn.dataset.filtroCidade;
+    filtro.querySelectorAll(".chip").forEach(function(ch){ ch.classList.toggle("on", ch === btn); });
+    var visiveis = 0;
+    document.querySelectorAll("#vitrine [data-cidade]").forEach(function(card){
+      var mostra = !cidade || card.dataset.cidade === cidade || card.dataset.cidade === "todas";
+      card.style.display = mostra ? "" : "none";
+      if(mostra && card.dataset.cidade === cidade) visiveis++;
+    });
+    var semComercio = !!cidade && visiveis === 0;
+    vazio.classList.toggle("mostra", semComercio);
+    if(semComercio){
+      document.getElementById("vitrineVaziaTitulo").textContent = "Ainda não há comércios de " + cidade + " cadastrados";
+      document.getElementById("vitrineVaziaTexto").textContent = "Tem comércio em " + cidade + "? Seja o primeiro da sua cidade no GN PORTAL DE NOTÍCIAS — cadastre aqui para que todos vejam!";
+      var sel = document.getElementById("adCidade");
+      if(sel) sel.value = cidade;
+    }
+  });
+})();
 
 /* entrada suave dos cartões ao rolar */
 var revealObs = null;
